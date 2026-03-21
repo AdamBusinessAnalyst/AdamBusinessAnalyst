@@ -1,49 +1,54 @@
-# Adam Peterson
+# Hi, I'm Adam Peterson 👋
 
-### Data Analyst · AI & Automation
-
-Hi, I’m Adam! I focus on turning messy operational data into clear insights and practical actions. I bridge the gap between raw data and business decisions using SQL, Python, and Automation workflows.
-
-**Location:** Vilnius, Lithuania 
-**Email:** adampetersoncode@gmail.com
-[LinkedIn](https://www.linkedin.com/in/adampeterson1) · [GitHub](https://github.com/AdamBusinessAnalyst) 
-
----
-
-## Skills & Tech Stack
-
-| Category | Tools & Concepts |
-| :--- | :--- |
-| **Analysis & Engineering** | **SQL** (PostgreSQL, Window Functions), **Python** (Pandas, NumPy), **Excel** (Pivot Tables, VLOOKUP), ETL Pipelines |
-| **Visualization** | Power BI, Looker Studio, Tableau, IBM Cognos, Matplotlib, Seaborn |
-| **Automation & AI** | Zapier, Make (Integromat), n8n |
-| **Business Intelligence** | A/B Testing, KPI Monitoring, Cohort Analysis, Root Cause Analysis |
-| **Workflow** | Git/GitHub, JIRA, Jupyter Notebooks |
+Data Analyst based in Vilnius, Lithuania. I turn messy operational data into decisions that actually get used — using SQL, Python, and automation.
 
 ---
 
 ## Featured Projects
 
-### [Vinted Visibility in AI Search (SQL & AEO Strategy)](https://github.com/YOUR_USERNAME/Vinted-Visibility-Analysis)
+### 🔍 [Vinted Visibility in AI Search (AEO Analysis)](https://github.com/AdamBusinessAnalyst/Vinted-Visibility-in-AI-Search-An-AEO-Analysis-for-Men-s-Blazers)
+Analyzed whether Vinted listings appear in ChatGPT recommendations compared to eBay and Depop. Built a normalized SQL database to simulate AI search behavior and found that Vinted captures 75% of budget-focused queries — but loses out on branded searches due to inconsistent listing titles.
 
-* **Goal:** Analyze Vinted's "Share of Model" in AI search results (ChatGPT) compared to competitors like eBay and Depop.
-* **Tech:** SQL (Complex Joins, CASE statements, Aggregations), Data Modeling.
-* **Outcome:** Discovered Vinted dominates 75% of "budget" queries (<€20) but loses significant visibility on specific brand searches due to unstructured listing titles.
-
-### [SkyTab POS Support Analysis (Python & SQL)](https://github.com/AdamBusinessAnalyst/POS-Support-Call-Driver-Analysis)
-* **Goal:** Analyze support ticket data to distinguish between "Hardware" (connectivity) vs. "Operational" (menu config) friction points.
-* **Tech:** Python (Pandas for cleaning), SQL (for volume aggregation).
-* **Outcome:** Quantified that printer connectivity issues take **3x longer** to resolve than menu updates, validating the need for a specialized hardware support tier.
-
-  
+`SQL` · `Answer Engine Optimization` · `Marketplace Analysis`
 
 ---
 
-## Education & Certifications
+### 📞 [POS Support Call Driver Analysis](https://github.com/AdamBusinessAnalyst/POS-Support-Call-Driver-Analysis)
+Analyzed Salesforce support ticket data for a SkyTab POS system. Found that printer and card reader issues make up ~50% of all tickets and take 3x longer to resolve than routine tasks. Proposed a self-service menu tool that could cut ticket volume by 30%.
 
-* **IBM Data Analyst Professional Certificate** | Coursera (Completed Feb 2025)
-    * Comprehensive 9-course specialization covering SQL, Python, Data Visualization, and Excel.
-    * *Capstone:* End-to-end analysis of a real-world dataset, achieving a 100% peer-review score.
-* **DataCamp** – SQL, Excel, and Python Tracks
-* **AnalystBuilder.com** – Practical Data Analysis
-* **LCC International University** | Bachelor of Business Administration
+`Python` · `Pandas` · `Salesforce` · `Support Operations`
+
+---
+
+### ✅ [Excel Data Quality Autocheck](https://github.com/AdamBusinessAnalyst/Excel-Data-Quality-Autocheck)
+A reusable Python tool that scans Excel files for missing values, duplicate rows, and type inconsistencies. Built for analysts who need a fast validation step before loading data into reports or pipelines.
+
+`Python` · `Pandas` · `Data Validation`
+
+---
+
+### 📊 [IBM Data Analyst Capstone](https://github.com/AdamBusinessAnalyst/IBM-Data-Analytics)
+Identified in-demand programming skills by scraping job postings and survey data. Cleaned and analyzed with Python, then visualized findings in IBM Cognos and Google Looker Studio.
+
+`Python` · `Jupyter` · `IBM Cognos` · `Looker Studio`
+
+---
+
+## Tech Stack
+
+**Analysis:** PostgreSQL · Python (Pandas, NumPy) · Excel
+**Visualization:** Power BI · Looker Studio · Tableau · Matplotlib · Seaborn
+**Automation:** n8n · Make · Zapier
+**Workflow:** Git · JIRA · Jupyter Notebooks
+
+---
+
+## Certifications
+
+- IBM Data Analyst Professional Certificate (Coursera, 2025)
+- DataCamp — SQL, Excel, Python
+- BBA, LCC International University
+
+---
+
+📬 Open to data analyst and automation roles. [Connect on LinkedIn](https://www.linkedin.com/in/adampeterson1)
